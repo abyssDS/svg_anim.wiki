@@ -3,7 +3,7 @@ all animation are based and created with *Inkscape*
 You can proposed some link to grow our project.
 
 Here is some notes to obtain an **animation** designed on *Inkscape*
-##Create the svg file :
+## Create the svg file :
 First Create a new file,
 then File, scroll down to **Document Properties (Shift+Ctrl+D)**
 Set the units into **px** 
@@ -12,7 +12,7 @@ Set the units into **px**
 Close the pop up window
 inside create a path lets say a *star*
 Click on the Icon *stars and polygon* you can set the corners in the bar window and draw
-###Tips :
+## Tips :
 To drags the workspace in the center hold the middle button mouse 
 To Zoom In/Out Hold the Ctrl+scroll the middle mouse
 ![Screenshoot workspace](link Pictures)
