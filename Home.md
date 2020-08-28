@@ -24,7 +24,7 @@ To see the center of the star we create guides by click and hold Left Mouse in t
 ![Screenshoot workspace](link Pictures)
 Save as, scroll the extension into Optimised SVG (*.svg), save and click OK in the pop up window
 
-##Now Lets make the animation in our browser
+## Now Lets make the animation in our browser
 Open the file with your *text editor* or an IDE like *Sublime text*
 Here is my code :
 '''
