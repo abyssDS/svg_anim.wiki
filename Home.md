@@ -27,7 +27,7 @@ Save as, scroll the extension into Optimised SVG (*.svg), save and click OK in t
 ## Now Lets make the animation in our browser
 Open the file with your *text editor* or an IDE like *Sublime text*
 Here is my code :
-'''
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 <svg width="250" height="250" version="1.1" viewBox="0 0 66.146 66.146" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -44,10 +44,10 @@ Here is my code :
   <path d="m46.772 286.18-14.842-7.816-14.853 7.7956 2.847-16.531-12.004-11.717 16.602-2.4007 7.4341-15.037 7.4134 15.047 16.598 2.4236-12.02 11.7z" fill="none" stroke="#000"/>
  </g>
 </svg>
-'''
+```
 the code we need to change is the path near the end.
 This is the code inserted to have the animation rotation
-'''
+```
 <path d="m46.772 286.18-14.842-7.816-14.853 7.7956 2.847-16.531-12.004-11.717 16.602-2.4007 7.4341-15.037 7.4134 15.047 16.598 2.4236-12.02 11.7z" fill="none" stroke="#000">
 	<animateTransform attributeName="transform"
                           attributeType="XML"
@@ -57,7 +57,7 @@ This is the code inserted to have the animation rotation
                           dur="10s"
                           repeatCount="indefinite"/>
   </path>
-'''
+```
 
 Noticed I end the path at the end of the animation and include element description the *animateTransform*
 You can read some **Tips** in the link below
